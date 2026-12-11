@@ -1,3 +1,4 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
 import '../data/food_data.dart';
@@ -39,6 +40,11 @@ class HomePage extends StatelessWidget {
                         Navigator.pushNamed(context, AppRoutes.cart),
                   );
                 },
+              ),
+              IconButton(
+                tooltip: 'Keluar',
+                icon: const Icon(Icons.logout),
+                onPressed: () => FirebaseAuth.instance.signOut(),
               ),
               const SizedBox(width: 4),
             ],

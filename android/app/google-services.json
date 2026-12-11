@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1029541269690",
+    "project_id": "tugas9auth",
+    "storage_bucket": "tugas9auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029541269690:android:343ce6a886767a0c517283",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan_9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaJI3nmfo3Ly5MKG7liSFlqrN9AXBIZE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029541269690:android:b52b69810ad528e9517283",
+        "android_client_info": {
+          "package_name": "com.example.warung_makan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaJI3nmfo3Ly5MKG7liSFlqrN9AXBIZE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

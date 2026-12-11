@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 
+import 'pages/home_page.dart';
+import 'pages/login_page.dart';
 import 'routes/app_routes.dart';
+import 'services/auth_helper.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -18,7 +21,7 @@ class MyApp extends StatelessWidget {
         scaffoldBackgroundColor: const Color(0xFFFFF8F3),
         useMaterial3: true,
       ),
-      initialRoute: AppRoutes.home,
+      home: const AuthGate(login: LoginPage(), home: HomePage()),
       onGenerateRoute: AppRoutes.onGenerateRoute,
     );
   }
